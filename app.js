@@ -28,13 +28,15 @@ function ensureBaseline(p) {
 }
 
 function savePlan(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); return true; } catch (e) { return false; } }
-function factoryPlan() { return clone(window.DEFAULT_PLAN); }
+function factoryPlan() { return window.DEFAULT_PLAN ? clone(window.DEFAULT_PLAN) : { version: 1, title: '', modules: [], tasks: [], baseline: [] }; }
 
 async function repoPlan() {
-  try {
-    const r = await fetch('data/plan.json', { cache: 'no-store' });
-    if (r.ok) { const p = await r.json(); if (validPlan(p)) return p; }
-  } catch (e) { /* file:// u offline */ }
+  for (const url of ['data/plan.json', 'plan.json']) { // acepta plan.json dentro de data/ o suelto en la raíz
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (r.ok) { const p = await r.json(); if (validPlan(p)) return p; }
+    } catch (e) { /* file:// u offline */ }
+  }
   return null;
 }
 

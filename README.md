@@ -8,8 +8,8 @@ Gantt vivo con curva S y avance por hito. HTML, CSS y JavaScript puros: sin inst
 |---|---|
 | `index.html` | Gantt, curva S, avance por hito y detalle por tarea con checkbox |
 | `setup.html` | Editor: plazos, horas, hitos, agregar/borrar tareas y módulos |
-| `data/plan.json` | El plan (módulos, tareas, fechas, avance, línea base) |
-| `data/plan.js` | Copia del plan original, solo como respaldo si no se puede leer `plan.json` |
+| `plan.json` (o `data/plan.json`) | El plan (módulos, tareas, fechas, avance, línea base) |
+| `plan.js` (o `data/plan.js`) | Copia del plan original, solo como respaldo si no se puede leer `plan.json` |
 | `app.js`, `style.css` | Código y estilos compartidos |
 
 ## Publicar en GitHub Pages
@@ -22,7 +22,7 @@ Gantt vivo con curva S y avance por hito. HTML, CSS y JavaScript puros: sin inst
 ## Cómo se guarda tu avance
 
 - Todo lo que marques o edites se guarda **en el navegador** (localStorage), solo en ese dispositivo.
-- Para llevarlo a otro dispositivo o respaldarlo: botón **Descargar plan.json** → reemplaza `data/plan.json` en el repositorio (subiéndolo desde la web de GitHub, "Add file → Upload files") → en el otro dispositivo usa **Setup → Cargar plan.json del repositorio**.
+- Para llevarlo a otro dispositivo o respaldarlo: botón **Descargar plan.json** → reemplaza `plan.json` en el repositorio (subiéndolo desde la web de GitHub, "Add file → Upload files") → en el otro dispositivo usa **Setup → Cargar plan.json del repositorio**.
 - Si borras los datos del navegador pierdes el avance local, así que descarga el `plan.json` de vez en cuando.
 
 ## Curva S
