@@ -1,0 +1,919 @@
+{
+  "version": 1,
+  "title": "Plan de aprendizaje · Relaves (dic-2026 → ago-2027)",
+  "modules": [
+    {
+      "id": "m1",
+      "name": "M1 · Del proceso al relave",
+      "color": "#2f6fed",
+      "desc": "Temas: Balance de masas, propiedades del relave, métodos de disposición (convencional/espesado/pasta/filtrado), métodos de crecimiento (aguas arriba/abajo/eje central), casos de falla, clasificación de consecuencias.\nSoftware: QGIS, Python/Jupyter, Git/GitHub\nDatos: Descripción de la instalación, etapas de crecimiento, topografía (DEM por confirmar).\nHito: Ficha de la mina + curva altura-capacidad"
+    },
+    {
+      "id": "m2",
+      "name": "M2 · Mecánica de suelos aplicada",
+      "color": "#0e9f8e",
+      "desc": "Temas: Esfuerzo efectivo, presión de poros, resistencia drenada/no drenada, consolidación, ensayos (granulometría, Atterberg, triaxial CU, corte directo, CPTu), investigación de sitio.\nSoftware: Python (numpy, pandas, matplotlib), Jupyter\nDatos: Apéndices D y E del panel: CPT, veleta, índice, triaxial, corte simple, edómetro.\nHito: Modelo geotécnico con parámetros y plan de investigación"
+    },
+    {
+      "id": "m3",
+      "name": "M3 · Estabilidad estática",
+      "color": "#8b5cf6",
+      "desc": "Temas: Equilibrio límite (Bishop, Spencer, Morgenstern-Price), drenado vs no drenado, sensibilidad, reproducción de la falla de Mount Polley.\nSoftware: pySlope, pyCSS, xslope, SSAP (GeoStudio estudiante solo como contraste)\nDatos: Estratigrafía y resistencia no drenada de la cimentación; geometría de planos.\nHito: FS en 3 condiciones verificado con dos programas"
+    },
+    {
+      "id": "m4",
+      "name": "M4 · Sismo y licuefacción",
+      "color": "#e0701a",
+      "desc": "Temas: Peligro sísmico, pseudo-estático, licuefacción cíclica vs estática, caso Brumadinho.\nSoftware: liquepy, Python\nDatos: Informe del panel de Brumadinho + supuestos sísmicos peruanos declarados.\nHito: Susceptibilidad del relave y la cimentación + método constructivo recomendado"
+    },
+    {
+      "id": "m5",
+      "name": "M5 · Hidrología y balance hídrico",
+      "color": "#d6336c",
+      "desc": "Temas: Lluvia de diseño, escorrentía, balance planta–depósito–recuperación, borde libre, canales y vertedero.\nSoftware: HEC-HMS, Python (Monte Carlo)\nDatos: Apéndice G y reporte de balance de agua y carga; lluvia SENAMHI por confirmar.\nHito: Balance probabilístico + obras de manejo de agua"
+    },
+    {
+      "id": "m6",
+      "name": "M6 · Filtración y drenaje",
+      "color": "#4c9a2a",
+      "desc": "Temas: Darcy, línea freática, drenes y filtros, tubificación, instrumentación.\nSoftware: xslope (filtración), FloPy + MODFLOW 6\nDatos: Hidrogeología e instrumentación de los reportes anuales.\nHito: Modelo de filtración con y sin dren + disposición de piezómetros"
+    },
+    {
+      "id": "m7",
+      "name": "M7 · Geoquímica y calidad de agua",
+      "color": "#0b7285",
+      "desc": "Temas: ABA (AP, NP, NPR, NAG), DAR/lixiviación de metales, calidad del agua de filtración, normas ambientales peruanas (confirmar).\nSoftware: PHREEQC, PHREEQ-N-AMDTreat\nDatos: Estudios cinéticos y calidad de agua de los informes anuales.\nHito: Clasificación geoquímica + predicción de calidad de agua"
+    },
+    {
+      "id": "m8",
+      "name": "M8 · Vigilancia, rotura y emergencias",
+      "color": "#b8860b",
+      "desc": "Temas: Instrumentación y umbrales TARP, GISTM y normas peruanas, rotura y runout, plan de emergencia.\nSoftware: HEC-RAS 2D, r.avaflow (GRASS GIS)\nDatos: Volumen y geometría de la brecha; DEM por confirmar.\nHito: Plan de monitoreo + mapa de inundación comparando modelos"
+    },
+    {
+      "id": "m9",
+      "name": "M9 · Cierre, mejoras y diseño final",
+      "color": "#5c677d",
+      "desc": "Temas: Cierre, estabilidad e hidrología a largo plazo, costo de ciclo de vida, alternativas (espesado/pasta/filtrado/en tajo), evaluación multicriterio.\nSoftware: Python, QGIS, todo lo anterior\nDatos: Diseño corregido de la instalación: 'cómo habría sido un diseño que no falla'.\nHito: Informe de diseño con mejoras cuantificadas (antes/después)"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t11",
+      "module": "m1",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "hours": 12,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Balance de masas, propiedades del relave, métodos de disposición (convencional/espesado/pasta/filtrado), métodos de crecimiento (aguas arriba/abajo/eje central), casos de falla, clasificación de consecuencias."
+    },
+    {
+      "id": "t12",
+      "module": "m1",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2026-12-08",
+      "end": "2026-12-18",
+      "hours": 14,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: QGIS, Python/Jupyter, Git/GitHub"
+    },
+    {
+      "id": "t13",
+      "module": "m1",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2026-12-16",
+      "end": "2026-12-24",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Descripción de la instalación, etapas de crecimiento, topografía (DEM por confirmar)."
+    },
+    {
+      "id": "t14",
+      "module": "m1",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "hours": 6,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t15",
+      "module": "m1",
+      "name": "◆ HITO · Ficha de la mina + curva altura-capacidad",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "hours": 2,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t21",
+      "module": "m2",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "hours": 12,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Esfuerzo efectivo, presión de poros, resistencia drenada/no drenada, consolidación, ensayos (granulometría, Atterberg, triaxial CU, corte directo, CPTu), investigación de sitio."
+    },
+    {
+      "id": "t22",
+      "module": "m2",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-01-08",
+      "end": "2027-01-18",
+      "hours": 14,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: Python (numpy, pandas, matplotlib), Jupyter"
+    },
+    {
+      "id": "t23",
+      "module": "m2",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-01-16",
+      "end": "2027-01-24",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Apéndices D y E del panel: CPT, veleta, índice, triaxial, corte simple, edómetro."
+    },
+    {
+      "id": "t24",
+      "module": "m2",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-01-22",
+      "end": "2027-01-28",
+      "hours": 6,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t25",
+      "module": "m2",
+      "name": "◆ HITO · Modelo geotécnico con parámetros y plan de investigación",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "hours": 2,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t31",
+      "module": "m3",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-02-01",
+      "end": "2027-02-10",
+      "hours": 12,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Equilibrio límite (Bishop, Spencer, Morgenstern-Price), drenado vs no drenado, sensibilidad, reproducción de la falla de Mount Polley."
+    },
+    {
+      "id": "t32",
+      "module": "m3",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-02-08",
+      "end": "2027-02-18",
+      "hours": 14,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: pySlope, pyCSS, xslope, SSAP (GeoStudio estudiante solo como contraste)"
+    },
+    {
+      "id": "t33",
+      "module": "m3",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-02-16",
+      "end": "2027-02-24",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Estratigrafía y resistencia no drenada de la cimentación; geometría de planos."
+    },
+    {
+      "id": "t34",
+      "module": "m3",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-02-22",
+      "end": "2027-02-25",
+      "hours": 6,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t35",
+      "module": "m3",
+      "name": "◆ HITO · FS en 3 condiciones verificado con dos programas",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "hours": 2,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t41",
+      "module": "m4",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-03-01",
+      "end": "2027-03-10",
+      "hours": 12,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Peligro sísmico, pseudo-estático, licuefacción cíclica vs estática, caso Brumadinho."
+    },
+    {
+      "id": "t42",
+      "module": "m4",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-03-08",
+      "end": "2027-03-18",
+      "hours": 14,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: liquepy, Python"
+    },
+    {
+      "id": "t43",
+      "module": "m4",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-03-16",
+      "end": "2027-03-24",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Informe del panel de Brumadinho + supuestos sísmicos peruanos declarados."
+    },
+    {
+      "id": "t44",
+      "module": "m4",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "hours": 6,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t45",
+      "module": "m4",
+      "name": "◆ HITO · Susceptibilidad del relave y la cimentación + método constructivo recomendado",
+      "start": "2027-03-31",
+      "end": "2027-03-31",
+      "hours": 2,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t51",
+      "module": "m5",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-04-01",
+      "end": "2027-04-10",
+      "hours": 12,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Lluvia de diseño, escorrentía, balance planta–depósito–recuperación, borde libre, canales y vertedero."
+    },
+    {
+      "id": "t52",
+      "module": "m5",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-04-08",
+      "end": "2027-04-18",
+      "hours": 14,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: HEC-HMS, Python (Monte Carlo)"
+    },
+    {
+      "id": "t53",
+      "module": "m5",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-04-16",
+      "end": "2027-04-24",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Apéndice G y reporte de balance de agua y carga; lluvia SENAMHI por confirmar."
+    },
+    {
+      "id": "t54",
+      "module": "m5",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-04-22",
+      "end": "2027-04-27",
+      "hours": 6,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t55",
+      "module": "m5",
+      "name": "◆ HITO · Balance probabilístico + obras de manejo de agua",
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "hours": 2,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t61",
+      "module": "m6",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-05-01",
+      "end": "2027-05-10",
+      "hours": 7,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Darcy, línea freática, drenes y filtros, tubificación, instrumentación."
+    },
+    {
+      "id": "t62",
+      "module": "m6",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-05-08",
+      "end": "2027-05-18",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: xslope (filtración), FloPy + MODFLOW 6"
+    },
+    {
+      "id": "t63",
+      "module": "m6",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-05-16",
+      "end": "2027-05-24",
+      "hours": 5,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Hidrogeología e instrumentación de los reportes anuales."
+    },
+    {
+      "id": "t64",
+      "module": "m6",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-05-22",
+      "end": "2027-05-28",
+      "hours": 4,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t65",
+      "module": "m6",
+      "name": "◆ HITO · Modelo de filtración con y sin dren + disposición de piezómetros",
+      "start": "2027-05-31",
+      "end": "2027-05-31",
+      "hours": 1,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t71",
+      "module": "m7",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-06-01",
+      "end": "2027-06-10",
+      "hours": 7,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: ABA (AP, NP, NPR, NAG), DAR/lixiviación de metales, calidad del agua de filtración, normas ambientales peruanas (confirmar)."
+    },
+    {
+      "id": "t72",
+      "module": "m7",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-06-08",
+      "end": "2027-06-18",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: PHREEQC, PHREEQ-N-AMDTreat"
+    },
+    {
+      "id": "t73",
+      "module": "m7",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-06-16",
+      "end": "2027-06-24",
+      "hours": 5,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Estudios cinéticos y calidad de agua de los informes anuales."
+    },
+    {
+      "id": "t74",
+      "module": "m7",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-06-22",
+      "end": "2027-06-27",
+      "hours": 4,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t75",
+      "module": "m7",
+      "name": "◆ HITO · Clasificación geoquímica + predicción de calidad de agua",
+      "start": "2027-06-30",
+      "end": "2027-06-30",
+      "hours": 1,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t81",
+      "module": "m8",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-07-01",
+      "end": "2027-07-10",
+      "hours": 7,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Instrumentación y umbrales TARP, GISTM y normas peruanas, rotura y runout, plan de emergencia."
+    },
+    {
+      "id": "t82",
+      "module": "m8",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-07-08",
+      "end": "2027-07-18",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: HEC-RAS 2D, r.avaflow (GRASS GIS)"
+    },
+    {
+      "id": "t83",
+      "module": "m8",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-07-16",
+      "end": "2027-07-24",
+      "hours": 5,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Volumen y geometría de la brecha; DEM por confirmar."
+    },
+    {
+      "id": "t84",
+      "module": "m8",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-07-22",
+      "end": "2027-07-28",
+      "hours": 4,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t85",
+      "module": "m8",
+      "name": "◆ HITO · Plan de monitoreo + mapa de inundación comparando modelos",
+      "start": "2027-07-31",
+      "end": "2027-07-31",
+      "hours": 1,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    },
+    {
+      "id": "t91",
+      "module": "m9",
+      "name": "Absorber · lectura guiada con preguntas",
+      "start": "2027-08-01",
+      "end": "2027-08-10",
+      "hours": 7,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Temas: Cierre, estabilidad e hidrología a largo plazo, costo de ciclo de vida, alternativas (espesado/pasta/filtrado/en tajo), evaluación multicriterio."
+    },
+    {
+      "id": "t92",
+      "module": "m9",
+      "name": "Manos a la obra · reproducir ejemplo a mano y en código",
+      "start": "2027-08-08",
+      "end": "2027-08-18",
+      "hours": 8,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Software: Python, QGIS, todo lo anterior"
+    },
+    {
+      "id": "t93",
+      "module": "m9",
+      "name": "Aplicar a la mina modelo (Mount Polley)",
+      "start": "2027-08-16",
+      "end": "2027-08-24",
+      "hours": 5,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Datos: Diseño corregido de la instalación: 'cómo habría sido un diseño que no falla'."
+    },
+    {
+      "id": "t94",
+      "module": "m9",
+      "name": "Jugar y entregar · what-if + mini-informe (2–4 pág) + notebook",
+      "start": "2027-08-22",
+      "end": "2027-08-28",
+      "hours": 4,
+      "milestone": false,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Plantea una mejora, cuantifica el antes/después y entrégala en 2–4 páginas con su notebook."
+    },
+    {
+      "id": "t95",
+      "module": "m9",
+      "name": "◆ HITO · Informe de diseño con mejoras cuantificadas (antes/después)",
+      "start": "2027-08-31",
+      "end": "2027-08-31",
+      "hours": 1,
+      "milestone": true,
+      "done": false,
+      "doneDate": "",
+      "notes": "",
+      "detail": "Criterios: explicar el tema en 5 min sin notas; reproducir el ejemplo en código; decir qué supuesto invalidaría el resultado."
+    }
+  ],
+  "baseline": [
+    {
+      "id": "t11",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "hours": 12
+    },
+    {
+      "id": "t12",
+      "start": "2026-12-08",
+      "end": "2026-12-18",
+      "hours": 14
+    },
+    {
+      "id": "t13",
+      "start": "2026-12-16",
+      "end": "2026-12-24",
+      "hours": 8
+    },
+    {
+      "id": "t14",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "hours": 6
+    },
+    {
+      "id": "t15",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "hours": 2
+    },
+    {
+      "id": "t21",
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "hours": 12
+    },
+    {
+      "id": "t22",
+      "start": "2027-01-08",
+      "end": "2027-01-18",
+      "hours": 14
+    },
+    {
+      "id": "t23",
+      "start": "2027-01-16",
+      "end": "2027-01-24",
+      "hours": 8
+    },
+    {
+      "id": "t24",
+      "start": "2027-01-22",
+      "end": "2027-01-28",
+      "hours": 6
+    },
+    {
+      "id": "t25",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "hours": 2
+    },
+    {
+      "id": "t31",
+      "start": "2027-02-01",
+      "end": "2027-02-10",
+      "hours": 12
+    },
+    {
+      "id": "t32",
+      "start": "2027-02-08",
+      "end": "2027-02-18",
+      "hours": 14
+    },
+    {
+      "id": "t33",
+      "start": "2027-02-16",
+      "end": "2027-02-24",
+      "hours": 8
+    },
+    {
+      "id": "t34",
+      "start": "2027-02-22",
+      "end": "2027-02-25",
+      "hours": 6
+    },
+    {
+      "id": "t35",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "hours": 2
+    },
+    {
+      "id": "t41",
+      "start": "2027-03-01",
+      "end": "2027-03-10",
+      "hours": 12
+    },
+    {
+      "id": "t42",
+      "start": "2027-03-08",
+      "end": "2027-03-18",
+      "hours": 14
+    },
+    {
+      "id": "t43",
+      "start": "2027-03-16",
+      "end": "2027-03-24",
+      "hours": 8
+    },
+    {
+      "id": "t44",
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "hours": 6
+    },
+    {
+      "id": "t45",
+      "start": "2027-03-31",
+      "end": "2027-03-31",
+      "hours": 2
+    },
+    {
+      "id": "t51",
+      "start": "2027-04-01",
+      "end": "2027-04-10",
+      "hours": 12
+    },
+    {
+      "id": "t52",
+      "start": "2027-04-08",
+      "end": "2027-04-18",
+      "hours": 14
+    },
+    {
+      "id": "t53",
+      "start": "2027-04-16",
+      "end": "2027-04-24",
+      "hours": 8
+    },
+    {
+      "id": "t54",
+      "start": "2027-04-22",
+      "end": "2027-04-27",
+      "hours": 6
+    },
+    {
+      "id": "t55",
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "hours": 2
+    },
+    {
+      "id": "t61",
+      "start": "2027-05-01",
+      "end": "2027-05-10",
+      "hours": 7
+    },
+    {
+      "id": "t62",
+      "start": "2027-05-08",
+      "end": "2027-05-18",
+      "hours": 8
+    },
+    {
+      "id": "t63",
+      "start": "2027-05-16",
+      "end": "2027-05-24",
+      "hours": 5
+    },
+    {
+      "id": "t64",
+      "start": "2027-05-22",
+      "end": "2027-05-28",
+      "hours": 4
+    },
+    {
+      "id": "t65",
+      "start": "2027-05-31",
+      "end": "2027-05-31",
+      "hours": 1
+    },
+    {
+      "id": "t71",
+      "start": "2027-06-01",
+      "end": "2027-06-10",
+      "hours": 7
+    },
+    {
+      "id": "t72",
+      "start": "2027-06-08",
+      "end": "2027-06-18",
+      "hours": 8
+    },
+    {
+      "id": "t73",
+      "start": "2027-06-16",
+      "end": "2027-06-24",
+      "hours": 5
+    },
+    {
+      "id": "t74",
+      "start": "2027-06-22",
+      "end": "2027-06-27",
+      "hours": 4
+    },
+    {
+      "id": "t75",
+      "start": "2027-06-30",
+      "end": "2027-06-30",
+      "hours": 1
+    },
+    {
+      "id": "t81",
+      "start": "2027-07-01",
+      "end": "2027-07-10",
+      "hours": 7
+    },
+    {
+      "id": "t82",
+      "start": "2027-07-08",
+      "end": "2027-07-18",
+      "hours": 8
+    },
+    {
+      "id": "t83",
+      "start": "2027-07-16",
+      "end": "2027-07-24",
+      "hours": 5
+    },
+    {
+      "id": "t84",
+      "start": "2027-07-22",
+      "end": "2027-07-28",
+      "hours": 4
+    },
+    {
+      "id": "t85",
+      "start": "2027-07-31",
+      "end": "2027-07-31",
+      "hours": 1
+    },
+    {
+      "id": "t91",
+      "start": "2027-08-01",
+      "end": "2027-08-10",
+      "hours": 7
+    },
+    {
+      "id": "t92",
+      "start": "2027-08-08",
+      "end": "2027-08-18",
+      "hours": 8
+    },
+    {
+      "id": "t93",
+      "start": "2027-08-16",
+      "end": "2027-08-24",
+      "hours": 5
+    },
+    {
+      "id": "t94",
+      "start": "2027-08-22",
+      "end": "2027-08-28",
+      "hours": 4
+    },
+    {
+      "id": "t95",
+      "start": "2027-08-31",
+      "end": "2027-08-31",
+      "hours": 1
+    }
+  ]
+}
